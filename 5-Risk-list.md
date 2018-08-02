@@ -1,0 +1,33 @@
+In this document we present the risks that might affect the outcome of our project. By listing the risks we are made aware of what consequences they may have and how we can handle them so that they do not have to happen in the first place, or to mitigate the consequences caused by them. This is a document that will be updated throughout the project when new risks are detected.
+
+The table we are using for the risks uses nine columns with information that should be provided to make the risks more clear.
+* ID - Unique ID.
+* Name - A short name for the risk.
+* Description - Describes the risk.
+* Likelihood - How likely it is for the risk to happen. 1 being low, 5 being high.
+* Consequence - The consequence the risk has for the project. 1 being low consequences, 5 being high consequences.
+* Priority - Likelihood * Consequence. A high number equals high priority, a low number equals low priority.
+* Coverage strategy - How can we monitor this risk, who is responsible?
+* Consequence strategy - Can we in some way mitigate the consequence for the risk?
+* Likelihood strategy - Can we in some way reduce the likelihood for the risk to happen?
+
+Old risks that have been taken care of should be down prioritized and new risks should be added continuously.
+
+|ID|Name|Description|Likelihood|Consequence|Priority|Coverage Strategy|Consequence Strategy|Likelihood Strategy|
+|--|----|-----------|----------|-----------|--------|-----------------|--------------------|-------------------|
+|1 |Time estimation|Too optimistic time estimation for different tasks leads to tasks getting pushed to next iteration|4|3|12|Weekly meetings, everyone needs to be on the same page. Project manager is responsible|Prioritize tasks, so that the highest prioritized tasks get done first|Iteration plans where tasks gets prioritized and signed off by the group|
+|2 |Unrealistic expectations |Customer can have expectations, leading to a determination of failure despite the project meeting its goal and objectives. |3|3|9|Team involves customer in development to receive feedback. |Manage customer expectations. |Clear requirements definition. |
+|3 |Vague requirements |Vaguely specified requirements can be more time-consuming than expected |3|3|9|Constant communication with costumer to ensure that everyone understands the requirements.|Make sure the requirements are clear so development doesn't take longer then expected.|Involve customer in the progress of development.|
+|4 |Testing| Unit testing with Jest can be complicated when using React Router and other imported components. |3|3|9| Use StaticRouter or MemoryRouter to create mockups of Routes. [Link](https://reacttraining.com/react-router/web/guides/testing) |Check for alternative solutions. | Check for alternative solutions. |
+|5 |Customer Contact| Inadequate communication with the customer |2|4|8|Andrew initiates contact with customer|Regular customer contact and deliveries to ensure desired product development |-|
+|6 |Design/User interface |User interface doesn't fulfill desired requirements for target group etc. |2|4|8|Team needs to be aware of different standards and techniques used in the project. |Develop a UI that is easy to understand and navigate as the customer wishes. Constant delivery to customer and process received feedback. |Follow WCAG 2.1, level AA.|
+|7 |Dependence on external supplied components | Component has unwanted hidden dependencies which might create maintainability issues for the group and later for the customer. |2|4|8| Document all dependencies on imported components/modules. |Do not import npm-modules that aren't well maintained. | Check for alternative components/modules if actual module has many dependencies |
+|8 |Requirements Inflation |As the project progresses more and more features that were not identified at the beginning of the project emerge that threaten timelines |2|3|6|Weekly contact with customer through emails or meetings where current progress is presented |Constant involvement of customer and developers |Constant involvement of customers and developers where changes and new requirements are included in following iterations|
+|9 |New techniques| Techniques that no one in the group has any knowledge of is needed to implement some requirements. |2|3|6| Investigate and learn techniques that is new for the group. |Use techniques that the group has experience of. | Check for alternative techniques if lack of knowledge. |
+|10 |Personnel turnover |Key personnel leave the project taking critical information with them that delays the project |1|4|4|-|Increased collaboration and information sharing on the team |Make sure team members share key information. Pair-programming, Comments in code, Naming convention. All group members have maximum access rights to repos and cloud environments. |
+|11 |SignalR/ASP.NET version| ASP.NET Core 2 is newly released and the SignalR client for this version is still in alpha.  |1|4|4|A working POC has been created, proving that this risk should have a low priority|Check for alternative frameworks or consider pure websockets implementation | The SignalR client **will** become production ready, since it is backed by Microsoft. |
+|12 |WebRTC| WebRTC is needed for video calls and live streaming. Uncertain if WebRTC can be used from server to client for live-broadcast.  |1|4|4| Create PoC for video calls and live streaming. |Check for alternative frameworks | WebRTC video call PoC is implemented so probably it will also work with live streaming. |
+|13 |Development environment| Different OS etc. can lead to various results during development |1|4|4|Setup Vagrant or Docker if use of different OS. Jimmy |Together decide what development environment to use in the project |Use vagrant or docker. Team use same OS.|
+|14 |Poor communication in team |Poor communication between team-members can lead to rework and reduced productivity|1|4|4|Each team-member report on planned work in slack every morning. Ask team for advice when uncertain. Team prioritize and distribute tasks together. |-|Use Slack to communicate in team. |
+|15 |Gold plating |Unnecessary features are added. |2|2|4|Team needs to be aware of the requirements and together decide what to do. |Strict adherence to requirements definition. |Stick to the prioritized requirements. |
+|16 |Insufficient or ineffective testing | Test are insufficient; many post-delivery defects might be reported  |1|3|3| Do manual testing and create unit tests while implementation of requirements |Make sure all features of a requirement are tested before merging branch with master | Unit test as much as possible |
