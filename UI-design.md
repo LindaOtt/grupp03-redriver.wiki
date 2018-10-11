@@ -1,4 +1,4 @@
-<a href="https://raw.githubusercontent.com/jimmybengtsson/grupp03-redriver/master/documentation/img/wiki/layout.jpg?token=AIQ-9jw4ouNB1fYJD18ZjROHn-YbVUotks5bFQmewA%3D%3D"><img src="https://raw.githubusercontent.com/jimmybengtsson/grupp03-redriver/master/documentation/img/wiki/layout.jpg?token=AIQ-9jw4ouNB1fYJD18ZjROHn-YbVUotks5bFQmewA%3D%3D" width="400" alt="Design UI"></a>  
+<a href="https://github.com/LindaOtt/grupp03-redriver/blob/master/documentation/img/wiki/layout.jpg"><img src="https://github.com/LindaOtt/grupp03-redriver/blob/master/documentation/img/wiki/layout.jpg" width="400" alt="Design UI"></a>  
 
 We have used Material-UI which contains a lot of predefined design elements. [Material-UI](https://material-ui.com/) are React components that implement [Google's Material Design](https://material.io/design/).
 
